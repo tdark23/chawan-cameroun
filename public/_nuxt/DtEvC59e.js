@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{F as e,H as t,at as n,zt as r}from"#entry";import{r as i,t as a}from"./_fwP9JnB.js";var o=t({__name:`privacy`,setup(t){return(t,o)=>(n(),e(i,{doc:r(a),path:`/privacy`,description:`Données de la simulation locale et suppression de la réservation sur cet appareil.`,other:{label:`Conditions`,href:`/terms`}},null,8,[`doc`]))}});export{o as default};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e,H as t,I as n,a as r,n as i,nt as a,o,r as s}from"#entry";import{t as c}from"./D-4h0MDb.js";var l=t({__name:`index`,setup(t){o({title:i.title,description:i.description,themeColor:i.colour,ogUrl:`${s}/`,ogTitle:i.shareTitle,ogDescription:i.shareDescription,twitterTitle:i.shareTitle,twitterDescription:i.shareDescription}),r({link:[{rel:`canonical`,href:`${s}/`}]});let l=c();return a(()=>l.value=!1),e(()=>l.value=!0),(e,t)=>n(``,!0)}});export{l as default};

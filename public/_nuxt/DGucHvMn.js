@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{F as e,H as t,at as n,zt as r}from"#entry";import{n as i,r as a}from"./_fwP9JnB.js";var o=t({__name:`terms`,setup(t){return(t,o)=>(n(),e(a,{doc:r(i),path:`/terms`,description:`Conditions de la démonstration Chawan au Cameroun. Simulation sans paiement, jusqu’à trois coffrets.`,other:{label:`Confidentialité`,href:`/privacy`}},null,8,[`doc`]))}});export{o as default};
